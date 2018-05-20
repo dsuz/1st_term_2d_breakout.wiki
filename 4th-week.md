@@ -6,8 +6,8 @@
 
 ### STEPS
 1. ブロックを崩すと得点が入るようにする
-    1. TargetBlockController に「ブロックを破壊した時に入る点数」を設定する public 変数を追加する
-    1. BallController に「スコアを保存する変数」を追加する
+    1. [TargetBlockController に「ブロックを破壊した時に入る点数」を設定する public 変数を追加する](https://github.com/dsuz/1st_term_2d_breakout/commit/e0c59f2a01bd5a3e54929f3708432979fe02cdb1#diff-258c77d90335925886a7a9cc998f65be)
+    1. [BallController に「スコアを保存する変数」を追加する](https://github.com/dsuz/1st_term_2d_breakout/commit/e0c59f2a01bd5a3e54929f3708432979fe02cdb1#diff-71b59b342198a6290efce54a6e97ddcd)
     1. BallController に「ターゲットブロックに衝突した時にスコアを加算する処理」を追加する
     1. ゲームシーンに「スコアを表示する Text」を追加する
     1. BallController に「点数が追加される度に表示を更新する処理」を追加する
