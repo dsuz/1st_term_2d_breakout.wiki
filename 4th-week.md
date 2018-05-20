@@ -12,8 +12,8 @@
     1. ゲームシーンに「スコアを表示する Text」を追加する
     1. BallController に「点数が追加される度に表示を更新する処理」を追加する
 1. ゲームオーバーとリスタートを制御する
-    1. BallController を修正して「ゲームを開始/リセットする」public 関数を追加する
-    1. ゲームを管理するための GameController を追加する。今回は「ミス」「ゲームオーバー」「キーボード入力したらスタート/リスタート」を制御する
+    1. [BallController を修正して「ゲームを開始/リセットする」public 関数を追加する](https://github.com/dsuz/1st_term_2d_breakout/blob/169ca038775860d076b7b948d8a8b1becb3c5760/Assets/BallController.cs)
+    1. [ゲームを管理するための GameController を追加する。](https://github.com/dsuz/1st_term_2d_breakout/blob/11af77c78ef4f91bdf0c34f8128db41ec2d26689/Assets/GameController.cs?ts=4)今回は「ミス」「ゲームオーバー」「キーボード入力したらスタート/リスタート」を制御する
     1. ゲームスタートやゲームオーバーを表示するための Text をシーンに追加する
     1. GameController をシーンに追加する
 
