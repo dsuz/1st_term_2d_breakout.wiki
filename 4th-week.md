@@ -12,11 +12,15 @@
     1. ゲームシーンに「スコアを表示する Text」を追加する
     1. BallController に「点数が追加される度に表示を更新する処理」を追加する
 1. ゲームオーバーとリスタートを制御する
-    1. [BallController を修正して「ゲームを開始/リセットする」public 関数を追加する](https://github.com/dsuz/1st_term_2d_breakout/blob/169ca038775860d076b7b948d8a8b1becb3c5760/Assets/BallController.cs)
+    1. [BallController を修正して「ゲームを開始/リセットする」public 関数を追加する](https://github.com/dsuz/1st_term_2d_breakout/blob/f679e45a87b74cc960b6e4b4b89b24f3b77cf850/Assets/BallController.cs)
     1. [ゲームを管理するための GameController を追加する。](https://github.com/dsuz/1st_term_2d_breakout/blob/11af77c78ef4f91bdf0c34f8128db41ec2d26689/Assets/GameController.cs?ts=4)今回は「ミス」「ゲームオーバー」「キーボード入力したらスタート/リスタート」を制御する
     1. ゲームスタートやゲームオーバーを表示するための Text をシーンに追加する
     1. GameController をシーンに追加する
-
+1. ボールがぶつかる度に少しずつ動きを速くする
+    1. ボールの Collider に設定している Physics Material 2D の Bounciness を 1 より大きくする
+1. ボールが水平移動してゲーム進行が不可能にならないようにする
+    1. [BallController を修正して、水平に移動している時には上下に力を加えて動きを調整する](https://github.com/dsuz/1st_term_2d_breakout/commit/8bde187d379ff617e4693145f32039a8a1e23c7d#diff-71b59b342198a6290efce54a6e97ddcd)
+ 
 ### STRETCH GOAL
 1. リスタート時にはブロックを並べ直す
 1. ブロックが全て壊れたらゲームクリアとする
