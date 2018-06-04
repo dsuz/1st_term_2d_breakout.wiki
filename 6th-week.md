@@ -24,9 +24,9 @@
     * Color: 適当に透けさせる
 
 ## SE をつける
-ボールと Game Controller のオブジェクトに Audio Source を追加する
-Audio Clip を設定する。Play On Awake と Loop を Off にすること
-BallController, GameController スクリプトから Audio Source を再生する
+1. ボールと Game Controller のオブジェクトに Audio Source を追加する
+1. Audio Clip を設定する。Play On Awake と Loop を Off にすること
+1. BallController, GameController スクリプトから Audio Source を再生する
 
 ## 動くブロックを作る
 MovingObjectController スクリプトを動かしたいブロックに追加し、Inspector から設定する
